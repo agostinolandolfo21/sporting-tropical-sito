@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sporting Tropical — Centro sportivo a Frattamaggiore</title>
+<meta name="description" content="Centro Sportivo Sporting Tropical a Frattamaggiore (NA): due campi da calcio a 5, Campo Blu e Campo Rosso. Prenota su WhatsApp.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#F3F6F1;font-family:'Barlow', system-ui, sans-serif;color:#10202E;line-height:1.5}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid #F5B72E;outline-offset:3px}
+img{max-width:100%}
+
+.btn{transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.28)}
+.btn:active{transform:translateY(0);box-shadow:none}
+.navlink{position:relative;padding:8px 0}
+.navlink::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:#1B4FA8;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.navlink:hover::after{transform:scaleX(1)}
+.card{transition:transform .3s ease,box-shadow .3s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(12,35,64,.28)}
+.row{transition:transform .25s ease,background-color .25s ease}
+.row:hover{transform:translateX(8px);background-color:rgba(255,255,255,.05)}
+.flink{transition:color .2s ease}
+.flink:hover{color:#FFFFFF}
+.shot img{transition:transform .9s ease}
+.shot:hover img{transform:scale(1.05)}
+
+@keyframes rise{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}
+@keyframes draw{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+@keyframes sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.1s}
+.d2{animation-delay:.2s}
+.d3{animation-delay:.35s}
+.d4{animation-delay:.5s}
+.d5{animation-delay:.65s}
+.sway{transform-box:view-box;transform-origin:31px 56px;animation:sway 6s ease-in-out infinite}
+
+@supports (animation-timeline: view()){
+.reveal{animation-name:rise;animation-duration:1ms;animation-timing-function:linear;animation-fill-mode:both;animation-timeline:view();animation-range:entry 0% entry 40%}
+.lnv{stroke-dasharray:1000;animation-name:draw;animation-duration:1ms;animation-timing-function:linear;animation-fill-mode:both;animation-timeline:view();animation-range:entry 10% entry 90%}
+}
+
+@media (max-width:760px){.nav{display:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.94); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid #DCE5DA">
+<div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 10px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<div style="display: flex; align-items: center; gap: 12px">
+<svg viewBox="0 0 64 64" aria-hidden="true" style="width: 48px; height: 48px; display: block; flex: none">
+<circle cx="32" cy="32" r="32" fill="#0C2340"/>
+<g class="sway">
+<path d="M31 56 C32 46 33 38 34 28" fill="none" stroke="#F5B72E" stroke-width="4" stroke-linecap="round"/>
+<g fill="#4CC27E">
+<path d="M34 27 C26 16 14 17 8 26 C16 22 26 23 34 30 Z"/>
+<path d="M34 27 C28 12 18 8 11 12 C20 13 27 18 34 30 Z"/>
+<path d="M34 27 C30 16 31 11 35 8 C38 13 38 20 34 30 Z"/>
+<path d="M34 27 C40 12 48 9 54 13 C47 14 41 18 34 30 Z"/>
+<path d="M34 27 C42 16 52 17 57 26 C50 22 42 23 34 30 Z"/>
+</g>
+<circle cx="31" cy="30" r="2.4" fill="#F5B72E"/>
+<circle cx="37" cy="30" r="2.4" fill="#F5B72E"/>
+</g>
+<path d="M18 56 H46" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+<div style="display: flex; flex-direction: column; line-height: 1">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #1B4FA8">Sporting</span>
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 30px; font-weight: 800; letter-spacing: 0.02em; text-transform: uppercase; color: #0C2340">Tropical</span>
+</div>
+</div>
+<nav class="nav" aria-label="Principale" style="display: flex; align-items: center; gap: 32px; font-size: 16px; font-weight: 600; color: #10202E">
+<a class="navlink" href="#campi">I campi</a>
+<a class="navlink" href="#prenota">Come si prenota</a>
+<a class="navlink" href="#dove">Dove siamo</a>
+</nav>
+<a class="btn" href="https://wa.me/393394532426?text=Ciao!%20Vorrei%20informazioni%20o%20prenotare%20un%20campo%20allo%20Sporting%20Tropical" style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 44px; padding: 0 20px; background: #1B4FA8; color: #FFFFFF; font-size: 16px; font-weight: 600; border-radius: 6px">Prenota</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section style="position: relative; overflow: hidden; background: #0C2340; color: #FFFFFF">
+<svg viewBox="0 0 640 640" aria-hidden="true" style="position: absolute; right: -220px; bottom: -260px; width: 640px; height: 640px; pointer-events: none">
+<circle cx="320" cy="320" r="300" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="4"/>
+<circle cx="320" cy="320" r="6" fill="#FFFFFF" fill-opacity="0.07"/>
+</svg>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 72px 24px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<p class="rise d1" style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #F5B72E">Centro sportivo · Frattamaggiore</p>
+<h1 class="rise d2" style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: clamp(64px, 11vw, 144px); line-height: 0.88; text-transform: uppercase; letter-spacing: 0.01em">Sporting<br>Tropical</h1>
+<p class="rise d3" style="margin: 0; max-width: 38ch; font-size: 22px; color: #C9D6E6">Due campi da calcio a 5, aperti dal lunedì al venerdì dalle 16:00. Partite serali dalle 19:00 a mezzanotte. Prenota su WhatsApp.</p>
+<div class="rise d4" style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="https://wa.me/393394532426?text=Ciao!%20Vorrei%20informazioni%20o%20prenotare%20un%20campo%20allo%20Sporting%20Tropical" style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 52px; padding: 0 28px; background: #F5B72E; color: #10202E; font-size: 18px; font-weight: 600; border-radius: 6px">Prenota su WhatsApp</a>
+<a class="btn" href="https://agostinolandolfo21.github.io/sporting-tropical/" style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 52px; padding: 0 28px; border: 2px solid #FFFFFF; color: #FFFFFF; font-size: 18px; font-weight: 600; border-radius: 6px">Vedi il calendario</a>
+</div>
+<div class="rise d5" style="display: flex; flex-wrap: wrap; gap: 16px 40px; padding-top: 24px; border-top: 1px solid #2B4568">
+<div style="display: flex; flex-direction: column">
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 40px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums">Dalle 16:00</span>
+<span style="font-size: 15px; color: #B9C7DA">Lunedì–venerdì</span>
+</div>
+<div style="display: flex; flex-direction: column">
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 40px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums">19:00–24:00</span>
+<span style="font-size: 15px; color: #B9C7DA">Partite serali</span>
+</div>
+<div style="display: flex; flex-direction: column">
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 40px; font-weight: 700; line-height: 1">2 campi</span>
+<span style="font-size: 15px; color: #B9C7DA">Calcio a 5</span>
+</div>
+<div style="display: flex; flex-direction: column">
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 40px; font-weight: 700; line-height: 1">€ 7</span>
+<span style="font-size: 15px; color: #B9C7DA">A persona per partita</span>
+</div>
+</div>
+</div>
+<div style="flex: 1 1 320px; max-width: 540px; min-width: 0; display: flex; align-items: flex-start; gap: 16px">
+<figure class="shot rise d3" style="flex: 1 1 0; min-width: 0; margin: 0">
+<div style="overflow: hidden; border-radius: 8px; aspect-ratio: 3 / 4; max-width: 100%; background: #1B4FA8">
+<img src="campo-blu.jpg" alt="Campo Blu visto da un angolo: erba sintetica verde con bordo blu, porta e rete di protezione" loading="eager" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+<figcaption style="margin-top: 12px; padding-top: 10px; border-top: 4px solid #2F6FE0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 28px; font-weight: 800; line-height: 1; text-transform: uppercase">Campo Blu</figcaption>
+</figure>
+<figure class="shot rise d4" style="flex: 1 1 0; min-width: 0; margin: 48px 0 0">
+<div style="overflow: hidden; border-radius: 8px; aspect-ratio: 3 / 4; max-width: 100%; background: #B3261E">
+<img src="campo-rosso.jpg" alt="Campo Rosso visto da un angolo: erba sintetica verde scuro con bordo rosso, porta e rete di protezione" loading="eager" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+<figcaption style="margin-top: 12px; padding-top: 10px; border-top: 4px solid #D9453A; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 28px; font-weight: 800; line-height: 1; text-transform: uppercase">Campo Rosso</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- CAMPI -->
+<section id="campi" style="scroll-margin-top: 72px">
+<div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 88px 24px">
+<div class="reveal">
+<h2 style="margin: 0 0 12px; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: clamp(40px, 6vw, 64px); line-height: 1; text-transform: uppercase; text-wrap: balance">I nostri due campi</h2>
+<p style="margin: 0 0 40px; max-width: 56ch; font-size: 19px; color: #3F4F5C">Scegli il campo e scrivici l'orario che preferisci. La richiesta arriva su WhatsApp e ti rispondiamo noi.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+
+<div class="card reveal" style="flex: 1 1 360px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px; padding: 32px; background: #1B4FA8; color: #FFFFFF; border-radius: 8px">
+<svg viewBox="0 0 360 150" aria-hidden="true" style="width: 100%; height: auto; display: block">
+<rect x="0" y="0" width="360" height="150" rx="8" fill="#2F6FE0"/>
+<g fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2">
+<rect class="lnv" x="12" y="12" width="336" height="126"/>
+<line class="lnv" x1="180" y1="12" x2="180" y2="138"/>
+<circle class="lnv" cx="180" cy="75" r="24"/>
+<rect class="lnv" x="12" y="37" width="44" height="76"/>
+<rect class="lnv" x="304" y="37" width="44" height="76"/>
+<rect class="lnv" x="12" y="57" width="18" height="36"/>
+<rect class="lnv" x="330" y="57" width="18" height="36"/>
+</g>
+</svg>
+<h3 style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 48px; line-height: 1; text-transform: uppercase">Campo Blu</h3>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #4A78CC"><span style="color: #CFE0FA">Formato</span><span style="font-weight: 600">Calcio a 5</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #4A78CC"><span style="color: #CFE0FA">Partite</span><span style="font-weight: 600; font-variant-numeric: tabular-nums">19:00 – 24:00</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #4A78CC"><span style="color: #CFE0FA">Tariffa</span><span style="font-weight: 600">€ 7 a persona per partita</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #4A78CC; border-bottom: 1px solid #4A78CC"><span style="color: #CFE0FA">Pagamento</span><span style="font-weight: 600">Al campo</span></div>
+</div>
+<a class="btn" href="https://wa.me/393394532426?text=Ciao!%20Vorrei%20prenotare%20il%20Campo%20Blu%20allo%20Sporting%20Tropical" style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 52px; padding: 0 28px; background: #FFFFFF; color: #1B4FA8; font-size: 18px; font-weight: 600; border-radius: 6px">Prenota il Campo Blu</a>
+</div>
+
+<div class="card reveal" style="flex: 1 1 360px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px; padding: 32px; background: #B3261E; color: #FFFFFF; border-radius: 8px">
+<svg viewBox="0 0 360 150" aria-hidden="true" style="width: 100%; height: auto; display: block">
+<rect x="0" y="0" width="360" height="150" rx="8" fill="#CF4338"/>
+<g fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2">
+<rect class="lnv" x="12" y="12" width="336" height="126"/>
+<line class="lnv" x1="180" y1="12" x2="180" y2="138"/>
+<circle class="lnv" cx="180" cy="75" r="24"/>
+<rect class="lnv" x="12" y="37" width="44" height="76"/>
+<rect class="lnv" x="304" y="37" width="44" height="76"/>
+<rect class="lnv" x="12" y="57" width="18" height="36"/>
+<rect class="lnv" x="330" y="57" width="18" height="36"/>
+</g>
+</svg>
+<h3 style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 48px; line-height: 1; text-transform: uppercase">Campo Rosso</h3>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D4675F"><span style="color: #FBD9D5">Formato</span><span style="font-weight: 600">Calcio a 5</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D4675F"><span style="color: #FBD9D5">Partite</span><span style="font-weight: 600; font-variant-numeric: tabular-nums">19:00 – 24:00</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D4675F"><span style="color: #FBD9D5">Tariffa</span><span style="font-weight: 600">€ 7 a persona per partita</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D4675F; border-bottom: 1px solid #D4675F"><span style="color: #FBD9D5">Pagamento</span><span style="font-weight: 600">Al campo</span></div>
+</div>
+<a class="btn" href="https://wa.me/393394532426?text=Ciao!%20Vorrei%20prenotare%20il%20Campo%20Rosso%20allo%20Sporting%20Tropical" style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 52px; padding: 0 28px; background: #FFFFFF; color: #B3261E; font-size: 18px; font-weight: 600; border-radius: 6px">Prenota il Campo Rosso</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- COME SI PRENOTA -->
+<section id="prenota" style="scroll-margin-top: 72px; background: #E4ECE3">
+<div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 88px 24px">
+<h2 class="reveal" style="margin: 0 0 48px; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: clamp(40px, 6vw, 64px); line-height: 1; text-transform: uppercase; text-wrap: balance">Come si prenota</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 32px">
+<div class="reveal" style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 12px; padding-top: 20px; border-top: 4px solid #10202E">
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 64px; font-weight: 800; line-height: 1; color: #1B4FA8">1</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600">Scegli campo e orario</h3>
+<p style="margin: 0; font-size: 18px; color: #3F4F5C">Controlla i giorni liberi nel calendario online dei prossimi 7 giorni, oppure scrivici l'orario che preferisci.</p>
+</div>
+<div class="reveal" style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 12px; padding-top: 20px; border-top: 4px solid #10202E">
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 64px; font-weight: 800; line-height: 1; color: #1B4FA8">2</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600">Invia la richiesta</h3>
+<p style="margin: 0; font-size: 18px; color: #3F4F5C">Premi Prenota e il messaggio arriva direttamente a noi su WhatsApp, già scritto.</p>
+</div>
+<div class="reveal" style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 12px; padding-top: 20px; border-top: 4px solid #10202E">
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 64px; font-weight: 800; line-height: 1; color: #1B4FA8">3</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600">Paga di persona</h3>
+<p style="margin: 0; font-size: 18px; color: #3F4F5C">Nessun pagamento online: si paga al centro sportivo, 7 euro a persona per partita.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- DOVE SIAMO -->
+<section id="dove" style="scroll-margin-top: 72px; background: #0C2340; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div class="reveal" style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: clamp(40px, 6vw, 64px); line-height: 1; text-transform: uppercase; text-wrap: balance">Dove siamo</h2>
+<p style="margin: 0; font-size: 26px; line-height: 1.3">Via Sepano, 4<br>80027 Frattamaggiore (NA)</p>
+<div style="display: flex; flex-direction: column; max-width: 460px; margin-top: 12px">
+<span style="padding-bottom: 10px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #9FB4D0">Orari</span>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid #2B4568; font-size: 18px"><span>Lunedì – Venerdì</span><span style="font-weight: 600; font-variant-numeric: tabular-nums">dalle 16:00</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid #2B4568; border-bottom: 1px solid #2B4568; font-size: 18px"><span>Sabato e domenica</span><span style="font-weight: 600">su richiesta</span></div>
+</div>
+<p style="margin: 0; max-width: 44ch; font-size: 17px; color: #C9D6E6">Nel pomeriggio c'è la scuola calcio GT10 Palla a Centro, con cui siamo associati. Le partite si giocano la sera, dalle 19:00 alle 24:00. Nel fine settimana apriamo se ci chiami per una partita.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 8px">
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: rgba(255,255,255,0.07); border-radius: 999px; font-size: 15px">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="2" fill="none" stroke="#F5B72E" stroke-width="1.8"></rect><path d="M7 7 V5 a2 2 0 0 1 2 -2 h6 a2 2 0 0 1 2 2 v2" fill="none" stroke="#F5B72E" stroke-width="1.8"></path></svg>
+Parcheggio
+</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: rgba(255,255,255,0.07); border-radius: 999px; font-size: 15px">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 9 h12 v6 a4 4 0 0 1 -4 4 h-4 a4 4 0 0 1 -4 -4 Z" fill="none" stroke="#F5B72E" stroke-width="1.8"></path><path d="M17 11 h2 a2 2 0 0 1 0 4 h-2" fill="none" stroke="#F5B72E" stroke-width="1.8"></path><path d="M8 5 v2 M12 5 v2" stroke="#F5B72E" stroke-width="1.8" stroke-linecap="round"></path></svg>
+Bar e distributori
+</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: rgba(255,255,255,0.07); border-radius: 999px; font-size: 15px">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="#F5B72E" stroke-width="1.8"></circle><path d="M12 2.5 v2.5 M12 19 v2.5 M21.5 12 H19 M5 12 H2.5 M18.5 5.5 l-1.8 1.8 M7.3 16.7 l-1.8 1.8 M18.5 18.5 l-1.8 -1.8 M7.3 7.3 l-1.8 -1.8" stroke="#F5B72E" stroke-width="1.8" stroke-linecap="round"></path></svg>
+Illuminazione serale
+</span>
+</div>
+</div>
+<div class="reveal" style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column">
+<a class="row" href="https://wa.me/393394532426?text=Ciao!%20Vorrei%20informazioni%20o%20prenotare%20un%20campo%20allo%20Sporting%20Tropical" style="display: flex; flex-direction: column; gap: 2px; padding: 20px 0; border-top: 1px solid #2B4568">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #9FB4D0">WhatsApp</span>
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums">339 453 2426</span>
+</a>
+<a class="row" href="tel:+393394532426" style="display: flex; flex-direction: column; gap: 2px; padding: 20px 0; border-top: 1px solid #2B4568">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #9FB4D0">Telefono</span>
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums">339 453 2426</span>
+</a>
+<a class="row" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x133b074ddc552faf:0xde2c8df8e4c50d81" style="display: flex; flex-direction: column; gap: 2px; padding: 20px 0; border-top: 1px solid #2B4568; border-bottom: 1px solid #2B4568">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #9FB4D0">Indicazioni</span>
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1">Apri su Google Maps</span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #081A30; color: #9FB4D0">
+<div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 56px 24px 40px; display: flex; flex-wrap: wrap; gap: 40px 48px">
+<div style="flex: 2 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; gap: 12px">
+<svg viewBox="0 0 64 64" aria-hidden="true" style="width: 44px; height: 44px; display: block; flex: none">
+<circle cx="32" cy="32" r="31" fill="#0C2340" stroke="#2B4568" stroke-width="2"/>
+<path d="M31 56 C32 46 33 38 34 28" fill="none" stroke="#F5B72E" stroke-width="4" stroke-linecap="round"/>
+<g fill="#4CC27E">
+<path d="M34 27 C26 16 14 17 8 26 C16 22 26 23 34 30 Z"/>
+<path d="M34 27 C28 12 18 8 11 12 C20 13 27 18 34 30 Z"/>
+<path d="M34 27 C30 16 31 11 35 8 C38 13 38 20 34 30 Z"/>
+<path d="M34 27 C40 12 48 9 54 13 C47 14 41 18 34 30 Z"/>
+<path d="M34 27 C42 16 52 17 57 26 C50 22 42 23 34 30 Z"/>
+</g>
+<circle cx="31" cy="30" r="2.4" fill="#F5B72E"/>
+<circle cx="37" cy="30" r="2.4" fill="#F5B72E"/>
+<path d="M18 56 H46" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+<span style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 28px; font-weight: 800; letter-spacing: 0.02em; text-transform: uppercase; color: #FFFFFF">Sporting Tropical</span>
+</div>
+<p style="margin: 0; max-width: 36ch; font-size: 16px">Centro sportivo a Frattamaggiore con due campi da calcio a 5. Associati alla scuola calcio GT10 Palla a Centro.</p>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 8px; font-size: 16px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #FFFFFF">Contatti</span>
+<span>Via Sepano, 4<br>80027 Frattamaggiore (NA)</span>
+<a class="flink" href="tel:+393394532426" style="font-variant-numeric: tabular-nums">339 453 2426</a>
+<span>Lun–Ven dalle 16:00<br>Sabato e domenica su richiesta</span>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 8px; font-size: 16px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #FFFFFF">Naviga</span>
+<a class="flink" href="#campi">I campi</a>
+<a class="flink" href="#prenota">Come si prenota</a>
+<a class="flink" href="#dove">Dove siamo</a>
+<a class="flink" href="https://agostinolandolfo21.github.io/sporting-tropical/">Calendario prenotazioni</a>
+</div>
+</div>
+<div style="border-top: 1px solid #1B3350">
+<div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 18px 24px; font-size: 14px">© 2026 Centro Sportivo Sporting Tropical</div>
+</div>
+</footer>
+
+</body>
+</html>
